@@ -13,8 +13,8 @@ These commands link the skill to your checkout, so keep the checkout at the same
 **Codex**
 
 ```sh
-mkdir -p ~/.agents/skills
-ln -s "$PWD/skills/lesson-deck" ~/.agents/skills/
+codex plugin marketplace add raskolnikov64/lesson-deck
+codex plugin add lesson-deck@lesson-deck
 ```
 
 **Claude Code**
