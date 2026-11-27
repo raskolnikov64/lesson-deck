@@ -1,0 +1,16 @@
+{
+  "name": "lesson-deck",
+  "plugins": [
+    {
+      "name": "lesson-deck",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}
